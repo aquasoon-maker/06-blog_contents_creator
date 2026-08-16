@@ -1,0 +1,237 @@
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: block;
+}
+
+.label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.required {
+  color: var(--primary);
+}
+
+.hint {
+  font-weight: 500;
+  color: var(--text-3);
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  font-size: 14.5px;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--panel);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 109, 246, 0.14);
+}
+
+.textarea {
+  margin-top: 10px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.chipRow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  white-space: nowrap;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  cursor: pointer;
+  border: 1px solid var(--input-border);
+  background: var(--panel);
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.chipActive {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.twoColInner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+}
+
+.segmented {
+  display: inline-flex;
+  background: var(--panel-2);
+  border-radius: 11px;
+  padding: 4px;
+  gap: 2px;
+}
+
+.segmentBtn {
+  white-space: nowrap;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  background: transparent;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.segmentBtnActive {
+  background: var(--panel);
+  font-weight: 700;
+  color: var(--primary);
+  box-shadow: 0 1px 2px rgba(20, 30, 60, 0.1);
+}
+
+.advancedToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  padding: 2px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.caret {
+  display: inline-block;
+  transition: transform 0.2s;
+  font-size: 16px;
+}
+
+.caretOpen {
+  transform: rotate(90deg);
+}
+
+.modelGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.modelRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px 8px 12px;
+}
+
+.modelDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex: none;
+}
+
+.modelLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.modelSelect {
+  margin-left: auto;
+  padding: 6px 8px;
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--divider);
+  padding-top: 18px;
+  margin-top: 2px;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footerHint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.footerCount {
+  color: var(--primary);
+  font-family: var(--font-mono);
+}
+
+.generateBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 26px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(59, 109, 246, 0.32);
+}
+
+.generateBtnDisabled {
+  background: #c3cde3;
+  cursor: not-allowed;
+  box-shadow: none;
+}

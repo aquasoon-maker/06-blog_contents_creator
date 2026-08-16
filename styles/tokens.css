@@ -1,0 +1,73 @@
+:root {
+  --bg: #f6f8fc;
+  --panel: #fff;
+  --panel-2: #f1f4fa;
+  --border: #e6eaf2;
+  --input-border: #dbe1ee;
+  --divider: #eef1f7;
+  --primary-soft: #eef3ff;
+  --text: #1a2333;
+  --text-2: #6b7488;
+  --text-3: #9aa3b5;
+  --skel-2: #e2e7f0;
+
+  --primary: #3b6df6;
+  --primary-hover: #2f5fe0;
+  --success: #34d399;
+  --danger: #e5484d;
+  --danger-soft: #fdecec;
+  --danger-border: #f6c9cb;
+  --favorite: #f5a623;
+  --favorite-soft: #fff8e8;
+  --favorite-border: #f7d98a;
+
+  --sidebar-bg: #0f1830;
+  --sidebar-panel: #182444;
+  --sidebar-border: #26345a;
+  --sidebar-text: #e6ebf5;
+  --sidebar-text-2: #9aa8c7;
+  --sidebar-text-3: #7d8cad;
+  --sidebar-active-bg: #243357;
+  --sidebar-badge-bg: #243357;
+  --sidebar-badge-text: #c8d3ee;
+
+  --type-title: #3b6df6;
+  --type-intro: #7c5cff;
+  --type-outline: #0ea5a4;
+  --type-draft: #f59e0b;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  --shadow-card: 0 1px 3px rgba(20, 30, 60, 0.04);
+  --shadow-pop: 0 8px 28px rgba(15, 24, 48, 0.35);
+
+  --font-sans: "Pretendard Variable", Pretendard, system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "Consolas", monospace;
+
+  --transition-fast: 150ms ease;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1020;
+  --panel: #141d33;
+  --panel-2: #1c2540;
+  --border: #28324e;
+  --input-border: #333f61;
+  --divider: #212b45;
+  --primary-soft: rgba(59, 109, 246, 0.18);
+  --text: #e7ecf7;
+  --text-2: #9aa8c7;
+  --text-3: #717f9f;
+  --skel-2: #242f4b;
+}
