@@ -11,9 +11,12 @@ type Props = {
   results: GenerationResults | null;
   loadingTypes: ContentType[];
   loadingCards: string[];
+  typeErrors: Partial<Record<ContentType, string>>;
+  cardErrors: Record<string, string>;
   favorites: FavoriteEntry[];
   onGenerate: () => void;
   onRegenerateAll: () => void;
+  onRetryType: (type: ContentType) => void;
   onRegenerateCard: (type: ContentType, index: number) => void;
   onToggleFavorite: (type: ContentType, text: string) => void;
   onCopy: (text: string) => void;
@@ -27,9 +30,12 @@ export function GeneratorView({
   results,
   loadingTypes,
   loadingCards,
+  typeErrors,
+  cardErrors,
   favorites,
   onGenerate,
   onRegenerateAll,
+  onRetryType,
   onRegenerateCard,
   onToggleFavorite,
   onCopy,
@@ -55,10 +61,13 @@ export function GeneratorView({
         results={results}
         loadingTypes={loadingTypes}
         loadingCards={loadingCards}
+        typeErrors={typeErrors}
+        cardErrors={cardErrors}
         variantCount={settings.variantCount}
         favorites={favorites}
         modelSelection={modelSelection}
         onCopy={onCopy}
+        onRetryType={onRetryType}
         onRegenerateCard={onRegenerateCard}
         onToggleFavorite={onToggleFavorite}
         onRegenerateAll={onRegenerateAll}

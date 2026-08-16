@@ -238,6 +238,57 @@
   background: var(--border);
 }
 
+.errorBox {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: var(--danger-soft);
+  border: 1px solid var(--danger-border);
+  border-radius: 14px;
+  padding: 16px 20px;
+}
+
+.errorCard {
+  background: var(--danger-soft);
+  border: 1px solid var(--danger-border);
+  border-radius: 14px;
+  padding: 18px 20px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.errorText {
+  font-size: 13.5px;
+  color: var(--danger);
+  line-height: 1.5;
+}
+
+.retryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: #fff;
+  border: 1px solid var(--danger-border);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--danger);
+  cursor: pointer;
+  white-space: nowrap;
+  align-self: flex-start;
+}
+
+.retryBtn:hover {
+  background: var(--danger-soft);
+}
+
 .skeletonBar {
   height: 11px;
   border-radius: 6px;

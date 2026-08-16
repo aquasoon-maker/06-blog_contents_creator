@@ -22,6 +22,7 @@ export default function Home() {
         historyCount={gen.history.length}
         isDarkMode={isDarkMode}
         toggleDarkMode={toggleDarkMode}
+        apiKeyConfigured={gen.apiKeyConfigured}
       />
 
       <main className={styles.main}>
@@ -34,9 +35,12 @@ export default function Home() {
             results={gen.results}
             loadingTypes={gen.loadingTypes}
             loadingCards={gen.loadingCards}
+            typeErrors={gen.typeErrors}
+            cardErrors={gen.cardErrors}
             favorites={gen.favorites}
             onGenerate={gen.generateAll}
             onRegenerateAll={gen.regenerateAll}
+            onRetryType={gen.retryType}
             onRegenerateCard={gen.regenerateCard}
             onToggleFavorite={gen.toggleFavorite}
             onCopy={gen.copyCard}

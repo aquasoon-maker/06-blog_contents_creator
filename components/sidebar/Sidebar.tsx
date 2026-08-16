@@ -14,9 +14,18 @@ type Props = {
   historyCount: number;
   isDarkMode: boolean;
   toggleDarkMode: () => void;
+  apiKeyConfigured: boolean | null;
 };
 
-export function Sidebar({ view, setView, favoritesCount, historyCount, isDarkMode, toggleDarkMode }: Props) {
+export function Sidebar({
+  view,
+  setView,
+  favoritesCount,
+  historyCount,
+  isDarkMode,
+  toggleDarkMode,
+  apiKeyConfigured,
+}: Props) {
   return (
     <aside className={styles.sidebar}>
       <div className={styles.brand}>
@@ -48,7 +57,7 @@ export function Sidebar({ view, setView, favoritesCount, historyCount, isDarkMod
 
       <div className={styles.footer}>
         <ThemeToggle isDark={isDarkMode} onToggle={toggleDarkMode} />
-        <StatusCard />
+        <StatusCard apiKeyConfigured={apiKeyConfigured} />
       </div>
     </aside>
   );

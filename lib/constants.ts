@@ -6,7 +6,14 @@ export const LENGTH_OPTIONS: Length[] = ["짧게", "보통", "길게"];
 
 export const VARIANT_COUNT_OPTIONS: VariantCount[] = [3, 5];
 
-export const MODEL_OPTIONS: ModelName[] = ["Claude Opus 4.5", "Claude Sonnet 5", "Claude Haiku 4.5"];
+export const MODEL_OPTIONS: ModelName[] = ["Claude Opus 5", "Claude Sonnet 5", "Claude Haiku 4.5"];
+
+// 화면 표시용 이름 -> 실제 Claude API 모델 ID
+export const MODEL_IDS: Record<ModelName, string> = {
+  "Claude Opus 5": "claude-opus-5",
+  "Claude Sonnet 5": "claude-sonnet-5",
+  "Claude Haiku 4.5": "claude-haiku-4-5-20251001",
+};
 
 export const TYPE_ORDER: ContentType[] = ["title", "intro", "outline", "draft"];
 

@@ -6,7 +6,7 @@ export type Length = "짧게" | "보통" | "길게";
 
 export type VariantCount = 3 | 5;
 
-export type ModelName = "Claude Opus 4.5" | "Claude Sonnet 5" | "Claude Haiku 4.5";
+export type ModelName = "Claude Opus 5" | "Claude Sonnet 5" | "Claude Haiku 4.5";
 
 export type ModelSelection = Record<ContentType, ModelName>;
 

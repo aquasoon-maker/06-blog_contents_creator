@@ -12,13 +12,43 @@ type Props = {
   text: string;
   isFavorite: boolean;
   isRegenerating: boolean;
+  error?: string;
   onCopy: () => void;
   onRegenerate: () => void;
   onToggleFavorite: () => void;
 };
 
-export function ResultCard({ type, index, text, isFavorite, isRegenerating, onCopy, onRegenerate, onToggleFavorite }: Props) {
+export function ResultCard({
+  type,
+  index,
+  text,
+  isFavorite,
+  isRegenerating,
+  error,
+  onCopy,
+  onRegenerate,
+  onToggleFavorite,
+}: Props) {
   if (isRegenerating) return <CardSkeleton />;
+
+  if (error) {
+    return (
+      <div className={styles.errorCard}>
+        <div>
+          <span className={styles.badge} style={{ color: "var(--danger)", background: "transparent", padding: 0 }}>
+            변형 {index + 1} 재생성 실패
+          </span>
+          <p className={styles.errorText} style={{ marginTop: 8 }}>
+            {error}
+          </p>
+        </div>
+        <button type="button" className={styles.retryBtn} onClick={onRegenerate}>
+          <RefreshIcon size={14} />
+          다시 시도
+        </button>
+      </div>
+    );
+  }
 
   const isMultiline = type === "outline" || type === "draft";
 

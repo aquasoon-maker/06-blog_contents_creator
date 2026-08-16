@@ -13,10 +13,13 @@ type Props = {
   results: GenerationResults | null;
   loadingTypes: ContentType[];
   loadingCards: string[];
+  typeErrors: Partial<Record<ContentType, string>>;
+  cardErrors: Record<string, string>;
   variantCount: VariantCount;
   favorites: FavoriteEntry[];
   modelSelection: ModelSelection;
   onCopy: (text: string) => void;
+  onRetryType: (type: ContentType) => void;
   onRegenerateCard: (type: ContentType, index: number) => void;
   onToggleFavorite: (type: ContentType, text: string) => void;
   onRegenerateAll: () => void;
@@ -26,10 +29,13 @@ export function ResultsArea({
   results,
   loadingTypes,
   loadingCards,
+  typeErrors,
+  cardErrors,
   variantCount,
   favorites,
   modelSelection,
   onCopy,
+  onRetryType,
   onRegenerateCard,
   onToggleFavorite,
   onRegenerateAll,
@@ -64,6 +70,12 @@ export function ResultsArea({
             .filter((key) => key.startsWith(`${type}-`))
             .map((key) => Number(key.slice(type.length + 1)))
         );
+        const typeCardErrors: Record<number, string> = {};
+        Object.entries(cardErrors).forEach(([key, message]) => {
+          if (key.startsWith(`${type}-`)) {
+            typeCardErrors[Number(key.slice(type.length + 1))] = message;
+          }
+        });
         return (
           <TypeSection
             key={type}
@@ -72,11 +84,14 @@ export function ResultsArea({
             variantCount={variantCount}
             isLoadingType={loadingTypes.includes(type)}
             loadingCardIndexes={loadingCardIndexes}
+            error={typeErrors[type]}
+            cardErrors={typeCardErrors}
             favorites={favorites}
             modelSelection={modelSelection}
             onCopy={onCopy}
             onRegenerate={onRegenerateCard}
             onToggleFavorite={onToggleFavorite}
+            onRetryType={onRetryType}
           />
         );
       })}
